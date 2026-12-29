@@ -1,0 +1,9 @@
+group_id,language,label,text,predicted_label,score
+s005,hi,1,मैं अपनी इंटर्नशिप में मशीन लर्निंग सीखना चाहता हूँ।,0,0.5463753223390204
+s029,en,1,I studied natural language processing and want to apply it in an internship.,0,0.5337190525803754
+s036,en,1,I analyzed A/B test results and confidence intervals.,0,0.5387166901254048
+s036,hi,1,मैंने A/B test के परिणामों और confidence intervals का विश्लेषण किया।,0,0.5407012080930111
+s105,en,0,I recorded expenses in the accounting system.,1,0.5159233716795918
+s105,hi,0,मैंने accounting system में खर्च दर्ज किए।,1,0.5234816980288274
+s114,en,0,I have no experience with predictive modeling and seek a retail role.,1,0.585102851045688
+s114,hi,0,मुझे predictive modeling का अनुभव नहीं है और मैं रिटेल की भूमिका चाहता हूँ।,1,0.5958903013053374

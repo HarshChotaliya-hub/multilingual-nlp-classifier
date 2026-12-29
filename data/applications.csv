@@ -1,0 +1,257 @@
+group_id,language,label,text
+s001,en,1,Built a regression model to estimate apartment prices using Python.
+s001,hi,1,मैंने Python से मकानों की कीमत का अनुमान लगाने वाला रिग्रेशन मॉडल बनाया।
+s002,en,1,I trained a classifier to detect spam in email.
+s002,hi,1,मैंने ईमेल में स्पैम पहचानने के लिए क्लासिफायर प्रशिक्षित किया।
+s003,en,1,My internship involved evaluating machine learning models.
+s003,hi,1,मेरी इंटर्नशिप में मशीन लर्निंग मॉडल का मूल्यांकन करना शामिल था।
+s004,en,1,I cleaned transaction data with pandas before training a model.
+s004,hi,1,मॉडल प्रशिक्षित करने से पहले मैंने pandas से लेनदेन का डेटा साफ किया।
+s005,en,1,I want to study machine learning during my internship.
+s005,hi,1,मैं अपनी इंटर्नशिप में मशीन लर्निंग सीखना चाहता हूँ।
+s006,en,1,I made a dashboard to explore sales trends with SQL and Python.
+s006,hi,1,मैंने SQL और Python से बिक्री के रुझान समझने के लिए डैशबोर्ड बनाया।
+s007,en,1,I compared precision and recall for a fraud detection model.
+s007,hi,1,मैंने धोखाधड़ी पहचानने वाले मॉडल की precision और recall की तुलना की।
+s008,en,1,I implemented k-means clustering for customer segmentation.
+s008,hi,1,मैंने ग्राहकों के समूह बनाने के लिए k-means clustering लागू की।
+s009,en,1,My capstone used neural networks to recognize handwritten digits.
+s009,hi,1,मेरे प्रोजेक्ट में हस्तलिखित अंकों को पहचानने के लिए neural networks इस्तेमाल हुए।
+s010,en,1,I analyzed survey responses using statistical methods.
+s010,hi,1,मैंने सांख्यिकीय तरीकों से सर्वे के जवाबों का विश्लेषण किया।
+s011,en,1,I built a recommendation engine for a movie catalog.
+s011,hi,1,मैंने फिल्मों के लिए एक recommendation engine बनाया।
+s012,en,1,I worked on feature engineering for a loan default prediction model.
+s012,hi,1,मैंने ऋण चूक का अनुमान लगाने वाले मॉडल की feature engineering पर काम किया।
+s013,en,1,I used cross validation to select a classifier.
+s013,hi,1,मैंने क्लासिफायर चुनने के लिए cross validation किया।
+s014,en,1,I deployed a trained scikit-learn model behind an API.
+s014,hi,1,मैंने प्रशिक्षित scikit-learn मॉडल को API के जरिए उपलब्ध कराया।
+s015,en,1,I explored missing values in a dataset using pandas.
+s015,hi,1,मैंने pandas से एक डेटासेट में missing values का अध्ययन किया।
+s016,en,1,I trained a vision model to classify crop images.
+s016,hi,1,मैंने फसलों की तस्वीरें वर्गीकृत करने के लिए vision model प्रशिक्षित किया।
+s017,en,1,I am interested in a data science internship.
+s017,hi,1,मुझे डेटा साइंस इंटर्नशिप में रुचि है।
+s018,en,1,I used time series forecasting to predict electricity demand.
+s018,hi,1,मैंने बिजली की मांग का अनुमान लगाने के लिए time series forecasting इस्तेमाल की।
+s019,en,1,I evaluated an NLP model for sentiment analysis.
+s019,hi,1,मैंने sentiment analysis के लिए NLP मॉडल का मूल्यांकन किया।
+s020,en,1,I completed a course project on gradient boosting.
+s020,hi,1,मैंने gradient boosting पर एक कोर्स प्रोजेक्ट पूरा किया।
+s021,en,1,I wrote SQL queries to analyze retention cohorts.
+s021,hi,1,मैंने उपयोगकर्ताओं के retention का विश्लेषण करने के लिए SQL queries लिखीं।
+s022,en,1,I measured model drift in a customer scoring pipeline.
+s022,hi,1,मैंने customer scoring pipeline में model drift मापा।
+s023,en,1,My research compared transformer embeddings for search.
+s023,hi,1,मेरे शोध में खोज के लिए transformer embeddings की तुलना की गई।
+s024,en,1,I used statistical hypothesis testing in an experiment.
+s024,hi,1,मैंने एक प्रयोग में statistical hypothesis testing की।
+s025,en,1,I trained a model to predict bicycle rentals.
+s025,hi,1,मैंने साइकिल किराये की संख्या का अनुमान लगाने वाला मॉडल प्रशिक्षित किया।
+s026,en,1,I built an image classifier using transfer learning.
+s026,hi,1,मैंने transfer learning से image classifier बनाया।
+s027,en,1,I created a reproducible pipeline for training regression models.
+s027,hi,1,मैंने रिग्रेशन मॉडल प्रशिक्षण के लिए reproducible pipeline बनाई।
+s028,en,1,I analyzed hospital waiting times with Python statistics.
+s028,hi,1,मैंने Python के सांख्यिकीय तरीकों से अस्पताल के प्रतीक्षा समय का विश्लेषण किया।
+s029,en,1,I studied natural language processing and want to apply it in an internship.
+s029,hi,1,मैंने natural language processing पढ़ी है और इंटर्नशिप में इसे लागू करना चाहता हूँ।
+s030,en,1,I used gradient boosted trees to predict delivery delays.
+s030,hi,1,मैंने डिलीवरी में देरी का अनुमान लगाने के लिए gradient boosted trees इस्तेमाल किए।
+s031,en,1,I built a data visualization of public transport usage.
+s031,hi,1,मैंने सार्वजनिक परिवहन के उपयोग का डेटा visualization बनाया।
+s032,en,1,I tuned hyperparameters for a support vector machine.
+s032,hi,1,मैंने support vector machine के hyperparameters को tune किया।
+s033,en,1,I built a model that tags support tickets by topic.
+s033,hi,1,मैंने support tickets को विषय के अनुसार वर्गीकृत करने वाला मॉडल बनाया।
+s034,en,1,I compared random forests with a linear baseline.
+s034,hi,1,मैंने random forest और linear baseline की तुलना की।
+s035,en,1,I assembled labeled text data to train a language classifier.
+s035,hi,1,मैंने भाषा क्लासिफायर प्रशिक्षित करने के लिए labeled text data तैयार किया।
+s036,en,1,I analyzed A/B test results and confidence intervals.
+s036,hi,1,मैंने A/B test के परिणामों और confidence intervals का विश्लेषण किया।
+s037,en,1,I wrote a Python notebook to explore and model house prices.
+s037,hi,1,मैंने मकानों की कीमतों का विश्लेषण और मॉडल बनाने के लिए Python notebook लिखी।
+s038,en,1,I implemented dimensionality reduction with PCA.
+s038,hi,1,मैंने PCA से dimensionality reduction लागू किया।
+s039,en,1,I am looking for hands-on experience with predictive analytics.
+s039,hi,1,मैं predictive analytics में व्यावहारिक अनुभव चाहता हूँ।
+s040,en,1,I tracked F1 scores while improving a text classifier.
+s040,hi,1,मैंने text classifier सुधारते समय F1 scores दर्ज किए।
+s041,en,1,I built a pipeline to forecast inventory needs.
+s041,hi,1,मैंने inventory की जरूरत का अनुमान लगाने के लिए pipeline बनाई।
+s042,en,1,I investigated data leakage in a machine learning experiment.
+s042,hi,1,मैंने मशीन लर्निंग प्रयोग में data leakage की जाँच की।
+s043,en,1,I used matplotlib to investigate outliers in sensor data.
+s043,hi,1,मैंने sensor data में outliers समझने के लिए matplotlib इस्तेमाल किया।
+s044,en,1,I trained a model to identify defective products from images.
+s044,hi,1,मैंने तस्वीरों से खराब उत्पाद पहचानने वाला मॉडल प्रशिक्षित किया।
+s045,en,1,I developed a question classifier for a chatbot.
+s045,hi,1,मैंने chatbot के लिए सवालों का क्लासिफायर बनाया।
+s046,en,1,I measured mean absolute error for a demand forecast.
+s046,hi,1,मैंने मांग के पूर्वानुमान के लिए mean absolute error मापा।
+s047,en,1,I transformed raw logs into features for anomaly detection.
+s047,hi,1,मैंने raw logs से anomaly detection के लिए features बनाए।
+s048,en,1,My data science project used SQL joins and exploratory analysis.
+s048,hi,1,मेरे डेटा साइंस प्रोजेक्ट में SQL joins और exploratory analysis का उपयोग हुआ।
+s049,en,1,I learned to validate neural network models on unseen data.
+s049,hi,1,मैंने अनदेखे डेटा पर neural network मॉडल validate करना सीखा।
+s050,en,1,I built a classifier for product reviews in Hindi.
+s050,hi,1,मैंने हिंदी में उत्पाद समीक्षाओं का क्लासिफायर बनाया।
+s051,en,1,I optimized a batch inference job for a trained ML model.
+s051,hi,1,मैंने प्रशिक्षित ML मॉडल के batch inference को बेहतर बनाया।
+s052,en,1,I used stratified sampling to evaluate a rare-event classifier.
+s052,hi,1,मैंने दुर्लभ घटनाओं के क्लासिफायर का मूल्यांकन stratified sampling से किया।
+s053,en,1,I used Python to calculate correlations between business metrics.
+s053,hi,1,मैंने Python से व्यावसायिक metrics के बीच correlation निकाला।
+s054,en,1,I studied recommender system evaluation using ranking metrics.
+s054,hi,1,मैंने ranking metrics से recommender systems का मूल्यांकन पढ़ा।
+s055,en,0,I coordinated volunteers for a college festival.
+s055,hi,0,मैंने कॉलेज उत्सव के लिए स्वयंसेवकों का समन्वय किया।
+s056,en,0,I handled customer complaints at a retail store.
+s056,hi,0,मैंने एक दुकान में ग्राहकों की शिकायतें संभालीं।
+s057,en,0,I designed promotional posters for a local event.
+s057,hi,0,मैंने स्थानीय कार्यक्रम के लिए प्रचार पोस्टर बनाए।
+s058,en,0,I managed social media accounts for a cafe.
+s058,hi,0,मैंने एक कैफे के सोशल मीडिया अकाउंट संभाले।
+s059,en,0,I prepared meeting agendas and maintained calendars.
+s059,hi,0,मैंने बैठकों के एजेंडा और कैलेंडर संभाले।
+s060,en,0,I am applying for a sales internship.
+s060,hi,0,मैं बिक्री की इंटर्नशिप के लिए आवेदन कर रहा हूँ।
+s061,en,0,I edited videos for a student film club.
+s061,hi,0,मैंने छात्र फिल्म क्लब के लिए वीडियो संपादित किए।
+s062,en,0,I wrote product descriptions for an online shop.
+s062,hi,0,मैंने ऑनलाइन दुकान के लिए उत्पादों का विवरण लिखा।
+s063,en,0,I organized a campus debate competition.
+s063,hi,0,मैंने कॉलेज में वाद-विवाद प्रतियोगिता आयोजित की।
+s064,en,0,I helped the finance team reconcile invoices manually.
+s064,hi,0,मैंने वित्त टीम को बिलों का मिलान करने में मदद की।
+s065,en,0,I created presentation slides for a marketing campaign.
+s065,hi,0,मैंने मार्केटिंग अभियान के लिए प्रस्तुति की स्लाइड बनाई।
+s066,en,0,I worked as a front desk receptionist.
+s066,hi,0,मैंने फ्रंट डेस्क रिसेप्शनिस्ट के रूप में काम किया।
+s067,en,0,I enjoy public speaking and team activities.
+s067,hi,0,मुझे सार्वजनिक भाषण और टीम गतिविधियाँ पसंद हैं।
+s068,en,0,I assisted with hiring interviews and scheduling.
+s068,hi,0,मैंने भर्ती साक्षात्कार और उनकी समय-सारणी में मदद की।
+s069,en,0,I managed stock counts at a clothing store.
+s069,hi,0,मैंने कपड़ों की दुकान में स्टॉक की गिनती संभाली।
+s070,en,0,I wrote a newsletter about campus sports.
+s070,hi,0,मैंने कॉलेज के खेलों पर एक न्यूज़लेटर लिखा।
+s071,en,0,I built a static website using HTML and CSS.
+s071,hi,0,मैंने HTML और CSS से एक स्थिर वेबसाइट बनाई।
+s072,en,0,I fixed layout bugs in a mobile app.
+s072,hi,0,मैंने मोबाइल ऐप के layout bugs ठीक किए।
+s073,en,0,I am seeking a graphic design internship.
+s073,hi,0,मैं ग्राफिक डिजाइन की इंटर्नशिप ढूंढ रहा हूँ।
+s074,en,0,I led the decoration team for a charity dinner.
+s074,hi,0,मैंने चैरिटी डिनर की सजावट टीम का नेतृत्व किया।
+s075,en,0,I prepared budgets and tracked receipts for a club.
+s075,hi,0,मैंने क्लब का बजट बनाया और रसीदें संभालीं।
+s076,en,0,I translated brochures into Hindi for an event.
+s076,hi,0,मैंने एक कार्यक्रम के लिए ब्रोशर का हिंदी में अनुवाद किया।
+s077,en,0,I wrote test cases for a login page.
+s077,hi,0,मैंने लॉगिन पेज के लिए test cases लिखे।
+s078,en,0,I completed a course in business communication.
+s078,hi,0,मैंने व्यावसायिक संचार का कोर्स पूरा किया।
+s079,en,0,I trained new employees on customer service procedures.
+s079,hi,0,मैंने नए कर्मचारियों को ग्राहक सेवा की प्रक्रियाएँ सिखाईं।
+s080,en,0,I am interested in an operations management role.
+s080,hi,0,मुझे operations management की भूमिका में रुचि है।
+s081,en,0,I edited photographs for the university magazine.
+s081,hi,0,मैंने विश्वविद्यालय की पत्रिका के लिए तस्वीरें संपादित कीं।
+s082,en,0,I prepared lesson plans for primary school students.
+s082,hi,0,मैंने प्राथमिक छात्रों के लिए पाठ योजनाएँ बनाईं।
+s083,en,0,I resolved shipping issues with delivery partners.
+s083,hi,0,मैंने डिलीवरी पार्टनरों के साथ शिपिंग की समस्याएँ सुलझाईं।
+s084,en,0,I created a brand identity and logo for a bakery.
+s084,hi,0,मैंने एक बेकरी के लिए ब्रांड पहचान और लोगो बनाया।
+s085,en,0,I researched competitor pricing for a sales presentation.
+s085,hi,0,मैंने बिक्री प्रस्तुति के लिए प्रतियोगियों की कीमतों पर जानकारी जुटाई।
+s086,en,0,I wrote scripts for a podcast series.
+s086,hi,0,मैंने पॉडकास्ट सीरीज़ के लिए स्क्रिप्ट लिखीं।
+s087,en,0,I maintained attendance records for a sports team.
+s087,hi,0,मैंने खेल टीम की उपस्थिति का रिकॉर्ड रखा।
+s088,en,0,I implemented a shopping cart in JavaScript.
+s088,hi,0,मैंने JavaScript में shopping cart बनाया।
+s089,en,0,I configured office printers and resolved network tickets.
+s089,hi,0,मैंने कार्यालय के प्रिंटर सेट किए और नेटवर्क टिकट संभाले।
+s090,en,0,I helped students practice interview communication.
+s090,hi,0,मैंने छात्रों को इंटरव्यू में बातचीत का अभ्यास कराया।
+s091,en,0,I wrote a proposal for a community gardening event.
+s091,hi,0,मैंने सामुदायिक बागवानी कार्यक्रम के लिए प्रस्ताव लिखा।
+s092,en,0,I arranged travel bookings for visiting speakers.
+s092,hi,0,मैंने अतिथि वक्ताओं की यात्रा की बुकिंग की।
+s093,en,0,I monitored ad campaigns and prepared creative briefs.
+s093,hi,0,मैंने विज्ञापन अभियानों पर नज़र रखी और creative briefs बनाए।
+s094,en,0,I used a spreadsheet to list office supplies.
+s094,hi,0,मैंने कार्यालय के सामान की सूची spreadsheet में बनाई।
+s095,en,0,I delivered a presentation about workplace etiquette.
+s095,hi,0,मैंने कार्यस्थल के शिष्टाचार पर प्रस्तुति दी।
+s096,en,0,I built a basic calculator in Python for a programming class.
+s096,hi,0,मैंने प्रोग्रामिंग की कक्षा के लिए Python में साधारण कैलकुलेटर बनाया।
+s097,en,0,I am seeking a human resources internship.
+s097,hi,0,मैं मानव संसाधन की इंटर्नशिप ढूंढ रहा हूँ।
+s098,en,0,I managed event registrations and sent reminders.
+s098,hi,0,मैंने कार्यक्रम के पंजीकरण और रिमाइंडर संभाले।
+s099,en,0,I handled bookkeeping for a small restaurant.
+s099,hi,0,मैंने एक छोटे रेस्तरां का बहीखाता संभाला।
+s100,en,0,I studied graphic typography and page composition.
+s100,hi,0,मैंने graphic typography और page composition का अध्ययन किया।
+s101,en,0,I wrote documentation for a command line utility.
+s101,hi,0,मैंने command line utility के लिए दस्तावेज लिखे।
+s102,en,0,I coordinated a product launch with the PR team.
+s102,hi,0,मैंने PR टीम के साथ उत्पाद लॉन्च का समन्वय किया।
+s103,en,0,I designed an interactive prototype in Figma.
+s103,hi,0,मैंने Figma में interactive prototype डिजाइन किया।
+s104,en,0,I helped schedule maintenance for office equipment.
+s104,hi,0,मैंने कार्यालय के उपकरणों के रखरखाव की समय-सारणी बनाने में मदद की।
+s105,en,0,I recorded expenses in the accounting system.
+s105,hi,0,मैंने accounting system में खर्च दर्ज किए।
+s106,en,0,I prepared a script for a customer service call.
+s106,hi,0,मैंने ग्राहक सेवा कॉल के लिए स्क्रिप्ट तैयार की।
+s107,en,0,I completed a project on mobile app interface design.
+s107,hi,0,मैंने मोबाइल ऐप के interface design पर प्रोजेक्ट पूरा किया।
+s108,en,0,I maintained a list of vendor contacts.
+s108,hi,0,मैंने विक्रेताओं के संपर्क की सूची संभाली।
+s109,en,0,I used a machine learning tool to generate a poster for a design contest.
+s109,hi,0,मैंने डिजाइन प्रतियोगिता का पोस्टर बनाने के लिए एक मशीन लर्निंग टूल इस्तेमाल किया।
+s110,en,0,I attended a talk about AI but my internship goal is event management.
+s110,hi,0,मैंने AI पर एक वार्ता सुनी लेकिन मेरा इंटर्नशिप लक्ष्य इवेंट मैनेजमेंट है।
+s111,en,0,I scheduled interviews for the data science hiring team.
+s111,hi,0,मैंने डेटा साइंस भर्ती टीम के इंटरव्यू तय किए।
+s112,en,0,I wrote a press release announcing an AI product.
+s112,hi,0,मैंने AI उत्पाद की घोषणा के लिए प्रेस विज्ञप्ति लिखी।
+s113,en,0,I prepared slides for a talk about the history of statistics.
+s113,hi,0,मैंने सांख्यिकी के इतिहास पर एक वार्ता के लिए स्लाइड तैयार कीं।
+s114,en,0,I have no experience with predictive modeling and seek a retail role.
+s114,hi,0,मुझे predictive modeling का अनुभव नहीं है और मैं रिटेल की भूमिका चाहता हूँ।
+s115,en,0,I sold software subscriptions to analytics teams.
+s115,hi,0,मैंने analytics टीमों को सॉफ्टवेयर सब्सक्रिप्शन बेचे।
+s116,en,0,I used an existing chatbot to answer customer emails.
+s116,hi,0,मैंने ग्राहकों के ईमेल का जवाब देने के लिए मौजूदा chatbot इस्तेमाल किया।
+s117,en,0,I proofread a report written by a machine learning researcher.
+s117,hi,0,मैंने मशीन लर्निंग शोधकर्ता की रिपोर्ट का प्रूफरीड किया।
+s118,en,0,I managed the travel budget for a data conference.
+s118,hi,0,मैंने डेटा सम्मेलन का यात्रा बजट संभाला।
+s119,en,1,My thesis estimated missing observations with multiple imputation.
+s119,hi,1,मेरी थीसिस में multiple imputation से missing observations का अनुमान लगाया गया।
+s120,en,1,I measured how well a ranking system places useful results first.
+s120,hi,1,मैंने मापा कि ranking system उपयोगी परिणामों को कितना ऊपर रखता है।
+s121,en,1,I designed an experiment to estimate the effect of a new feature.
+s121,hi,1,मैंने नई feature के प्रभाव का अनुमान लगाने के लिए प्रयोग डिजाइन किया।
+s122,en,1,I wrote a model that estimates the probability of a machine failing.
+s122,hi,1,मैंने मशीन खराब होने की संभावना का अनुमान लगाने वाला मॉडल लिखा।
+s123,en,1,I used bootstrapping to quantify uncertainty in a statistical estimate.
+s123,hi,1,मैंने सांख्यिकीय अनुमान की अनिश्चितता मापने के लिए bootstrapping की।
+s124,en,1,I have not deployed a model yet but trained one to detect unusual payments.
+s124,hi,1,मैंने अभी मॉडल deploy नहीं किया है लेकिन असामान्य भुगतान पहचानने वाला मॉडल प्रशिक्षित किया है।
+s125,en,1,I built a system that groups similar documents by their content.
+s125,hi,1,मैंने सामग्री के आधार पर मिलते-जुलते दस्तावेजों को समूहों में बाँटने वाला सिस्टम बनाया।
+s126,en,1,I predicted next week's electricity usage from historical readings.
+s126,hi,1,मैंने पुराने readings से अगले सप्ताह की बिजली खपत का अनुमान लगाया।
+s127,en,1,I checked whether a classifier performs consistently across different data sources.
+s127,hi,1,मैंने जाँचा कि classifier अलग-अलग डेटा स्रोतों पर एक जैसा प्रदर्शन करता है या नहीं।
+s128,en,1,I compared forecast errors on several held-out time windows.
+s128,hi,1,मैंने कई held-out समय अंतरालों पर forecast errors की तुलना की।
